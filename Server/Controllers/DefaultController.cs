@@ -8,10 +8,10 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Primitives;
 using Newtonsoft.Json;
-using RemoteSaveAdaptor.Client.Models;
+using RemoteSaveAdaptor.Shared;
 
 
-namespace RemoteSaveAdaptor.Controllers
+namespace RemoteSaveAdaptor.Server.Controllers
 {
 
     [ApiController]

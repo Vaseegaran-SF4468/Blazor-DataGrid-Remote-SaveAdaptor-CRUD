@@ -1,6 +1,6 @@
 ﻿@page "/"
+@using RemoteSaveAdaptor.Shared
 
-@using RemoteSaveAdaptor.Client.Models
 
 <SfGrid TValue="OrdersDetails" AllowPaging="true" Toolbar="@(new List<string>() { "Add", "Edit", "Delete", "Update", "Cancel" })" AllowFiltering="true" AllowSorting="true">
     <GridEditSettings AllowAdding="true" AllowDeleting="true" AllowEditing="true" Mode="EditMode.Normal"></GridEditSettings>
