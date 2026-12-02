@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RemoteSaveAdaptor.Client/RemoteSaveAdaptor.Client.csproj" />
+  <Project Path="RemoteSaveAdaptor/RemoteSaveAdaptor.csproj" />
+</Solution>

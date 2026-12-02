@@ -10,11 +10,10 @@ Datasource must be set to json property and set **RemoteSaveAdaptor** to the ada
 
 ### Architecture Overview
 
-This is a Blazor hosted application with a clear separation of concerns:
+This is a .NET 10 Blazor Web App (interactive WebAssembly render mode) with a clear separation of concerns:
 
-- **Client** (`/Client`): Blazor WebAssembly frontend with the DataGrid UI and client-side data operations
-- **Server** (`/Server`): ASP.NET Core backend with API endpoints for CRUD operations  
-- **Shared** (`/Shared`): Shared data models and types used by both client and server
+- **Client** (`/RemoteSaveAdaptor.Client`): Blazor WebAssembly frontend with the DataGrid UI, client-side data operations and the `OrdersDetails` model
+- **Server** (`/RemoteSaveAdaptor`): ASP.NET Core backend with API endpoints for CRUD operations  
 
 ## Features
 
@@ -25,9 +24,9 @@ This is a Blazor hosted application with a clear separation of concerns:
 
 ## Prerequisites
 
-* [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
+* [Visual Studio 2022 (17.14)](https://visualstudio.microsoft.com/vs/) or later
 * [Visual Studio Code](https://code.visualstudio.com/)
-* [.NET SDK 7.0](https://dotnet.microsoft.com/download/dotnet/7.0) or later
+* [.NET SDK 10.0](https://dotnet.microsoft.com/download/dotnet/10.0) or later
 
 ## Getting Started
 
