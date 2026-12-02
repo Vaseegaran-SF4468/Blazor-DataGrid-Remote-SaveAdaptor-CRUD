@@ -1,10 +1,10 @@
 ﻿@page "/"
-
 @using RemoteSaveAdaptor.Shared
+
 
 <SfGrid TValue="OrdersDetails" AllowPaging="true" Toolbar="@(new List<string>() { "Add", "Edit", "Delete", "Update", "Cancel" })" AllowFiltering="true" AllowSorting="true">
     <GridEditSettings AllowAdding="true" AllowDeleting="true" AllowEditing="true" Mode="EditMode.Normal"></GridEditSettings>
-    <SfDataManager Json="@Data" InsertUrl="/api/Default/Insert" RemoveUrl="/api/Default/Delete" UpdateUrl="/api/Default/Update" Adaptor="Adaptors.RemoteSaveAdaptor"></SfDataManager>
+    <SfDataManager Json="@Data" InsertUrl="/api/Default/Insert" RemoveUrl="/api/Default/Delete" UpdateUrl="/api/Default/Update" Adaptor="Adaptors.JsonAdaptor"></SfDataManager>
     <GridColumns>
         <GridColumn Field=@nameof(OrdersDetails.OrderID) HeaderText="Order ID" IsPrimaryKey="true" TextAlign="TextAlign.Right" Width="120"></GridColumn>
         <GridColumn Field=@nameof(OrdersDetails.CustomerID) HeaderText="Customer Name" Width="150"></GridColumn>
